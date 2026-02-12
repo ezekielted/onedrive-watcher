@@ -1,0 +1,8 @@
+watchdog
+requests
+pystray
+Pillow
+paho-mqtt
+python-dotenv
+pywin32
+pyinstaller
